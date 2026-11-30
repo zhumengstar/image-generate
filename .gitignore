@@ -10,3 +10,9 @@ output/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+.DS_Store
+__pycache__/
+*.py[cod]
+.playwright-mcp/
+.playwright-cli/
